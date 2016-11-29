@@ -1,0 +1,58 @@
+# About the Project
+
+A simple implementation of the database management system for learning purposes.
+
+The intent of the StudyDB is to demonstrate the implementation of the simplest possible, efficient implementation of the database management system. It is intended for learning purposes.
+
+# StudyDB Architecture
+
+The architecture of StudyDB follows the architecture of the database management system in presented in Hellerstein, Stonebraker and Hamilton paper titled ["Architecture of a Database System"](http://db.cs.berkeley.edu/papers/fntdb07-architecture.pdf).
+
+[![dbms.png](https://s13.postimg.org/epatmax07/dbms.png)](https://postimg.org/image/biga2ock3/)
+(Image taken from the paper above)
+
+## Process Manager
+
+### Admission Controll 
+
+### Dispatch and Scheduling
+
+## Client Communications Manager
+
+### Local Client Protocols
+
+### Remote Client Protocols
+
+Client listener implemented using Python's SocketServer.TcpServer.
+
+## Relational Query Processor
+
+### Query Parsing and Authorization
+
+### Query Rewrite
+
+### Query Optimizer
+
+### Plan Executor
+
+### DDL and Utility Processing
+
+## Transactional Storage Manager
+
+### Access Methods
+
+### Buffer Manager
+
+### Lock Manager
+
+### Log Manager
+
+## Shared Components and Utilities
+
+### Catalog Manager
+
+### Memory Manager
+
+### Administration, Monitoring, and Utilities
+
+### Batch Utilities
