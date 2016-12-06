@@ -68,7 +68,7 @@ Client listener implemented using Python's SocketServer.TcpServer.
 
 ## Query Parsing
 
-[Small Python Parser and Lexer - Part 1 - Lexer](http://jayconrod.com/posts/37/a-simple-interpreter-from-scratch-in-python-part-1) [Part 2 - Interpreter](http://jayconrod.com/posts/38/a-simple-interpreter-from-scratch-in-python-part-2),
+[Small Python Parser and Lexer - Part 1 - Lexer](http://jayconrod.com/posts/37/a-simple-interpreter-from-scratch-in-python-part-1), [Part 2 - Interpreter](http://jayconrod.com/posts/38/a-simple-interpreter-from-scratch-in-python-part-2),
 [AST and Data Structures](http://jayconrod.com/posts/39/a-simple-interpreter-from-scratch-in-python-part-3), and [Evaluator](http://jayconrod.com/posts/40/a-simple-interpreter-from-scratch-in-python-part-4)
 
 ## Query Optimizer
