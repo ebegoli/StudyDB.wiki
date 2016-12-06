@@ -62,3 +62,9 @@ Client listener implemented using Python's SocketServer.TcpServer.
 ## Classroom Lectures
 
 [CS 435 University of Montana](https://www.cs.montana.edu/defrance/courses/Spring_04/435/)
+
+## Query Optimization
+
+["Architecture of a Database System"](http://db.cs.berkeley.edu/papers/fntdb07-architecture.pdf)
+
+[Query Optimization by Yannis E. Ioannidis](http://cs.stanford.edu/people/widom/cs346/ioannidis.pdf)
