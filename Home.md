@@ -59,9 +59,19 @@ Client listener implemented using Python's SocketServer.TcpServer.
 
 # References
 
-## Research Papers and Books
+## General Database Architecture and Implementation
 
 [Architecture of a Database System by Hellerstein et al.](http://db.cs.berkeley.edu/papers/fntdb07-architecture.pdf)
+
+[Database Implementation](http://db.grussell.org/imp.html)
+
+
+## Query Parsing
+
+[Small Python Parser and Lexer - Part 1 - Lexer](http://jayconrod.com/posts/37/a-simple-interpreter-from-scratch-in-python-part-1) [Part 2 - Interpreter](http://jayconrod.com/posts/38/a-simple-interpreter-from-scratch-in-python-part-2),
+[AST and Data Structures](http://jayconrod.com/posts/39/a-simple-interpreter-from-scratch-in-python-part-3), and [Evaluator](http://jayconrod.com/posts/40/a-simple-interpreter-from-scratch-in-python-part-4)
+
+## Query Optimizer
 
 [Query Optimization by Yannis E. Ioannidis](http://cs.stanford.edu/people/widom/cs346/ioannidis.pdf)
 
