@@ -56,3 +56,9 @@ Client listener implemented using Python's SocketServer.TcpServer.
 ### Administration, Monitoring, and Utilities
 
 ### Batch Utilities
+
+# References
+
+## Classroom Lectures
+
+[CS 435 University of Montana](https://www.cs.montana.edu/defrance/courses/Spring_04/435/)
