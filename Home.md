@@ -8,7 +8,7 @@ The intent of the StudyDB is to demonstrate the implementation of the simplest p
 
 The architecture of StudyDB follows the architecture of the database management system in presented in Hellerstein, Stonebraker and Hamilton paper titled ["Architecture of a Database System"](http://db.cs.berkeley.edu/papers/fntdb07-architecture.pdf).
 
-[The Architecture of the Database System](https://postimg.org/image/q5r3skgyh/)
+(https://postimg.org/image/q5r3skgyh/)
 
 ## Process Manager
 
