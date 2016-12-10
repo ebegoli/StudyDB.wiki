@@ -12,7 +12,7 @@ The architecture of StudyDB follows the architecture of the database management 
 
 ## Process Manager
 
-### Admission Controll 
+### Admission Control
 
 ### Dispatch and Scheduling
 
