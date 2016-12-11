@@ -77,6 +77,8 @@ Client listener implemented using Python's SocketServer.TcpServer.
 
 ## Physical Data Storage
 
+[Relational Database Tables and B-Trees in Python](http://knuth.luther.edu/~leekent/CS2Plus/chap10/chap10.html)
+
 [From Quora: How does a relational DBMS internally store its data](https://www.quora.com/How-does-a-relational-DBMS-internally-store-its-data)
 
 ## Classroom Lectures
