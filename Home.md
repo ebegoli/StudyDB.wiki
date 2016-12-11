@@ -64,6 +64,7 @@ Client listener implemented using Python's SocketServer.TcpServer.
 
 [Database Implementation](http://db.grussell.org/imp.html)
 
+[How Databases Work by Coding Geek](http://coding-geek.com/how-databases-work/)
 
 ## Query Parsing
 
