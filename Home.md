@@ -75,6 +75,10 @@ Client listener implemented using Python's SocketServer.TcpServer.
 
 [Query Optimization by Yannis E. Ioannidis](http://cs.stanford.edu/people/widom/cs346/ioannidis.pdf)
 
+## Physical Data Storage
+
+[From Quora: How does a relational DBMS internally store its data](https://www.quora.com/How-does-a-relational-DBMS-internally-store-its-data)
+
 ## Classroom Lectures
 
 [CS 435 University of Montana](https://www.cs.montana.edu/defrance/courses/Spring_04/435/)
